@@ -10,7 +10,15 @@
 
 body {
 
-    background: #f1f5f9;
+    background: #0f172a;
+
+    display: flex;
+
+    justify-content: center;
+
+    align-items: center;
+
+    min-height: 100vh;
 
 }
 
