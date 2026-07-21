@@ -1,0 +1,94 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Oficina 360 - Veículos</title>
+
+    <link rel="stylesheet" href="/css/style.css">
+</head>
+
+<body>
+
+    <div class="container">
+
+        <aside class="sidebar">
+
+            <h2>Oficina 360</h2>
+
+            <ul>
+
+                <li><a href="dashboard.html">🏠 Inicio</a></li>
+
+                <li><a href="clientes.html">👤 Clientes</a></li>
+
+                <li><a href="veiculos.html">🚗 Veículos</a></li>
+
+                <li><a href="servicos.html">🛠 Serviços</a></li>
+
+                <li><a href="ordens.html">📋 Ordens</a></li>
+
+                <li><a href="relatorios.html">📊 Relatórios</a></li>
+
+                <li><a href="login.html">🚪 Sair</a></li>
+
+            </ul>
+
+        </aside>
+
+        <main class="content">
+
+            <h1>Cadastro de Veículos</h1>
+
+            <div class="formulario">
+
+                <select id="cliente"></select>
+
+                <input type="text" id="marca" placeholder="Marca">
+
+                <input type="text" id="modelo" placeholder="Modelo">
+
+                <input type="number" id="ano" placeholder="Ano">
+
+                <input type="text" id="placa" placeholder="Placa">
+
+                <input type="text" id="cor" placeholder="Cor">
+
+                <button onclick="salvarVeiculo()">Salvar Veículo</button>
+
+            </div>
+
+            <table>
+
+                <thead>
+
+                    <tr>
+
+                        <th>Cliente</th>
+                        <th>Marca</th>
+                        <th>Modelo</th>
+                        <th>Ano</th>
+                        <th>Placa</th>
+                        <th>Cor</th>
+                        <th>Ações</th>
+
+                    </tr>
+
+                </thead>
+
+                <tbody id="tabelaVeiculos">
+
+                </tbody>
+
+            </table>
+
+        </main>
+
+    </div>
+
+    <script src="/js/veiculos.js"></script>
+
+</body>
+
+</html>
